@@ -75,6 +75,7 @@
     "title": "미로찾기",
     "description": "",
     "image": "images/work_10.jpg",
-    "preview": "images/preview_10.jpg"
+    "preview": "images/preview_10.jpg",
+    "video": "videos/maze_video.mp4"
   }
 ]
