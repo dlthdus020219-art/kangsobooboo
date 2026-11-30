@@ -1,0 +1,80 @@
+[
+  {
+    "name": "권가택",
+    "title": "경찰서, 남산타워",
+    "description": "경찰서랑 남산타워를 만들었어요. 남산타워는 돌아갈 수 있게 만들었고, 바퀴 모양 레고로 청소기를 만들었어요. 나쁜 사람이 나타나면 경찰이 빨간색 의자를 타고 나쁜 사람을 잡으러 가요.",
+    "image": "images/original_01.jpg",
+    "preview": "images/preview_01.jpg",
+    "video": "videos/1000328813.mp4"
+  },
+  {
+    "name": "김건우",
+    "title": "변신하는 배",
+    "description": "날개 달린 배가 하늘로 높이 날아올라 펭귄으로 변신해요. 그래서 펭귄이 바다로 빠졌어요. 그리고 바다로 빠진 펭귄은 조개를 맛있게 먹고 엄마, 아빠를 찾아갔답니다.",
+    "image": "images/original_02.jpg",
+    "preview": "images/preview_02.jpg",
+    "extra": "images/work_02_extra.jpg",
+    "video": "videos/1000329271.mp4"
+  },
+  {
+    "name": "김건우",
+    "title": "펭귄",
+    "description": "",
+    "image": "images/original_03.jpg"
+  },
+  {
+    "name": "김준서",
+    "title": "키즈카페",
+    "description": "사람과 동물이 모두 놀이할 수 있는 키즈카페를 만들었어요.",
+    "image": "images/original_04.jpg",
+    "preview": "images/preview_04.jpg",
+    "video": "videos/1000330076.mp4"
+  },
+  {
+    "name": "김찬우",
+    "title": "경찰차",
+    "description": "도둑을 잡는 경찰차를 만들었어요. 경찰차가 도둑이 도망가지 못하게 막고, 작은 장치에서 물줄기가 나와서 도둑을 공격해요.",
+    "image": "images/original_05.jpg",
+    "preview": "images/preview_05.jpg",
+    "video": "videos/1000329761.mp4"
+  },
+  {
+    "name": "박서윤",
+    "title": "성",
+    "description": "도둑을 잡는 성을 만들었어요. 도둑이 나갈 수 없게 문을 만들고, 벽을 높이 쌓았어요. 그런데 도둑이 탈출을 했어요! 양쪽의 작은 꽃들이 경찰로 변신을 해서 도둑을 다시 잡았어요.",
+    "image": "images/original_06.jpg",
+    "preview": "images/preview_06.jpg",
+    "video": "videos/1000328812.mp4"
+  },
+  {
+    "name": "박재이",
+    "title": "티니핑 배",
+    "description": "티니핑 중 이클립스핑이 타는 배를 만들었어요. 갈색 문은 이클립스핑만 열 수 있는 문이에요. 이클립스핑이 사뿐핑과 하츄핑을 데리고 배를 타고 떠나요.",
+    "image": "images/original_07.jpg",
+    "preview": "images/preview_07.jpg",
+    "video": "videos/1000328625.mp4"
+  },
+  {
+    "name": "양지율",
+    "title": "오토바이",
+    "description": "오토바이를 타고 놀이공원에 갈 수 있어요. 이 오토바이는 2명까지 탈 수 있고, 바퀴 2개로 세울 수 있어요. 짐을 싣는 트렁크랑 빨리 갈 수 있는 부스터도 있어요.",
+    "image": "images/original_08.jpg",
+    "preview": "images/preview_08.jpg",
+    "video": "videos/1000328617.mp4"
+  },
+  {
+    "name": "위하율",
+    "title": "라푼젤 성",
+    "description": "라푼젤이 사는 성을 만들었어요. 맨 위에 주황색 창문에서 라푼젤이 창밖을 바라볼 수 있도록 만들었어요.",
+    "image": "images/original_09.jpg",
+    "preview": "images/preview_09.jpg",
+    "video": "videos/1000328607.mp4"
+  },
+  {
+    "name": "위하율",
+    "title": "미로찾기",
+    "description": "",
+    "image": "images/work_10.jpg",
+    "preview": "images/preview_10.jpg"
+  }
+]
